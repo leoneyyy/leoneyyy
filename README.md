@@ -7,22 +7,25 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/leon-schlender-897803348"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://leoneyyy.github.io/MeineWebseite/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <a href="mailto:leonschlender@gmx.de"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:leonschlender1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-### 🔎 Open to
+<h3 align="center">🔎 Open to</h3>
+
 **Internship (Praxisphase) and bachelor thesis opportunities in 2027** – ideally in backend development, software architecture or distributed systems.
 
-### 🧑‍💻 About me
+<h3 align="center">🧑‍💻 About me</h3>
+
 - 🎓 B.Sc. Media Computer Science, HS Osnabrück (since 2023, expected graduation 2027)
 - ☕ Focus: **Java**, **REST APIs with Quarkus**, clean architecture (ECB, design patterns)
 - 🌐 Distributed systems: RMI, TCP sockets, WebSockets
 - 📱 Android (Room, MVVM), web with Angular/TypeScript
 - 🎮 On the side: Unity, Blender and computer graphics (C++/OpenGL)
 
-### 🛠️ Tech stack
+<h3 align="center">🛠️ Tech stack</h3>
+
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" />
@@ -39,7 +42,8 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
-### 🚀 Selected projects
+<h3 align="center">🚀 Selected projects</h3>
+
 
 | Project | What it is | Tech |
 |---|---|---|
@@ -47,8 +51,3 @@
 | ⚽ [mannschaftssport](https://github.com/leoneyyy/mannschaftssport) | REST service for teams, players and managers; an adapter connects an external player-pass service | Java · Quarkus · REST |
 | 🪐 [Sonnensystem](https://github.com/leoneyyy/Sonnensystem) | Visual simulation of a simplified solar system | Java · JavaFX |
 | 🎞️ [gifs](https://github.com/leoneyyy/gifs) | Desktop tool that turns videos into GIFs | Java 21 |
-
-### 📊 GitHub stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoneyyy&layout=compact&hide_border=true&langs_count=6" />
-</p>
