@@ -14,7 +14,7 @@
 
 <h3 align="center">🔎 Open to</h3>
 
-**Internship (Praxisphase) and bachelor thesis opportunities in 2027**
+<p align="center">**Internship (Praxisphase) and bachelor thesis opportunities in 2027**</p>
 
 <h3 align="center">🧑‍💻 About me</h3>
 
