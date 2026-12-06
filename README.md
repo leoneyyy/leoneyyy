@@ -1,91 +1,54 @@
-<div align="center">
+<h1 align="center">Hi, I'm Leon 👋</h1>
 
-  <h1>Hi, I'm Leon 👋</h1>
+<p align="center">
+  Media Computer Science student (B.Sc.) at <b>Hochschule Osnabrück</b> · Java backend & software architecture
+</p>
 
-  <a href="https://github.com/leoneyyy">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Media+Computer+Science+%40+HS+Osnabr%C3%BCck;Java+%7C+Databases+%7C+REST+APIs;" alt="Typing SVG" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/leon-schlender-897803348"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leoneyyy.github.io/MeineWebseite/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="mailto:leonschlender@gmx.de"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-  <p>
-    <a href="mailto:leonschlender@gmx.de"><img src="https://img.shields.io/badge/Email-leonschlender%40gmx.de-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-    <a href="https://github.com/leoneyyy"><img src="https://img.shields.io/github/followers/leoneyyy?label=Followers&style=for-the-badge&logo=github&color=24292e" /></a>
-  </p>
+---
 
-  <hr>
+### 🔎 Open to
+**Internship (Praxisphase) and bachelor thesis opportunities in 2027** – ideally in backend development, software architecture or distributed systems.
 
-  <h3>🧑‍💻 About me</h3>
+### 🧑‍💻 About me
+- 🎓 B.Sc. Media Computer Science, HS Osnabrück (since 2023, expected graduation 2027)
+- ☕ Focus: **Java**, **REST APIs with Quarkus**, clean architecture (ECB, design patterns)
+- 🌐 Distributed systems: RMI, TCP sockets, WebSockets
+- 📱 Android (Room, MVVM), web with Angular/TypeScript
+- 🎮 On the side: Unity, Blender and computer graphics (C++/OpenGL)
 
-  <p>
-    🎓 B.Sc. <b>Media Computer Science</b> at <b>Osnabrück University of Applied Sciences</b><br>
-    ☕ Current focus: <b>Java</b>, <b>databases</b> and <b>REST APIs</b><br>
-    🌐 Web: <b>HTML</b>, <b>Servlets</b> and <b>WebSockets</b><br>
-    🌱 Currently learning: <b>Unity</b> and <b>Blender</b><br>
+### 🛠️ Tech stack
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
 
-  </p>
+### 🚀 Selected projects
 
-  <hr>
+| Project | What it is | Tech |
+|---|---|---|
+| 🍹 [mocktail-app](https://github.com/leoneyyy/mocktail-app) | REST API for mocktail recipes, with the external CocktailDB API connected through a gateway; ECB architecture and custom error mapping | Java · Quarkus · REST |
+| ⚽ [mannschaftssport](https://github.com/leoneyyy/mannschaftssport) | REST service for teams, players and managers; an adapter connects an external player-pass service | Java · Quarkus · REST |
+| 🪐 [Sonnensystem](https://github.com/leoneyyy/Sonnensystem) | Visual simulation of a simplified solar system | Java · JavaFX |
+| 🎞️ [gifs](https://github.com/leoneyyy/gifs) | Desktop tool that turns videos into GIFs | Java 21 |
 
-  <h3>🛠️ Tech Stack</h3>
-
-  <p>
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-    <img src="https://img.shields.io/badge/Servlets-007396?style=for-the-badge&logo=jakartaee&logoColor=white" />
-    <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-    <br>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  </p>
-
-  <hr>
-
-  <h3>🚀 Projects</h3>
-
-  <table>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <h4>📅 <a href="https://github.com/leoneyyy/Eventmate">Eventmate</a></h4>
-        Plan and organize events.<br/><br/>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      </td>
-      <td width="50%" align="center" valign="top">
-        <h4>💰 <a href="https://github.com/leoneyyy/PersonalFinaceManager">Personal Finance Manager</a></h4>
-        Keep track of your personal finances.<br/><br/>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <h4>🪐 <a href="https://github.com/leoneyyy/Sonnensystem">Solar System</a></h4>
-        A small simulation of our solar system.<br/><br/>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      </td>
-      <td width="50%" align="center" valign="top">
-        <h4>🎞️ <a href="https://github.com/leoneyyy/gifs">gifs</a></h4>
-        An experiment with GIFs in Java.<br/><br/>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      </td>
-    </tr>
-  </table>
-
-  <hr>
-
-  <h3>📊 GitHub Stats</h3>
-
-  <p>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=leoneyyy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoneyyy&layout=compact&theme=tokyonight&hide_border=true" />
-  </p>
-
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=leoneyyy&theme=tokyonight&hide_border=true" />
-  </p>
-
-  <hr>
-
-  <img src="https://komarev.com/ghpvc/?username=leoneyyy&color=2F81F7&style=flat-square&label=Profile+views" />
-
-</div>
+### 📊 GitHub stats
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoneyyy&layout=compact&hide_border=true&langs_count=6" />
+</p>
