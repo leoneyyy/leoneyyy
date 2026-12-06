@@ -14,7 +14,7 @@
 
 <h3 align="center">🔎 Open to</h3>
 
-**Internship (Praxisphase) and bachelor thesis opportunities in 2027** – ideally in backend development, software architecture or distributed systems.
+**Internship (Praxisphase) and bachelor thesis opportunities in 2027**
 
 <h3 align="center">🧑‍💻 About me</h3>
 
