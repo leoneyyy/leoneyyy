@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Leon 👋</h1>
 
 <p align="center">
-  Media Computer Science student (B.Sc.) at <b>Hochschule Osnabrück</b> · Java backend & software architecture
+  Media Computer Science student (B.Sc.) at <b>Hochschule Osnabrück</b>
 </p>
 
 <p align="center">
