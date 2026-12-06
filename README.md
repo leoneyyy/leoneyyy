@@ -48,6 +48,7 @@
 | Project | What it is | Tech |
 |---|---|---|
 | 📅 [Eventmate](https://github.com/leoneyyy/Eventmate) | Android app for planning group events with tasks, participants, progress tracking and chat | Java · Android · Room · MVVM |
+| 🕯️ **Late Checkout** *(in progress)* | First-person escape-room horror game in PS1 style, set in a hotel room: radio-tuning, keypad and CCTV puzzles; all 3D assets self-made in Blender | C# · Unity · Blender |
 | 🍹 [mocktail-app](https://github.com/leoneyyy/mocktail-app) | REST API for mocktail recipes, with the external CocktailDB API connected through a gateway; ECB architecture and custom error mapping | Java · Quarkus · REST |
 | ⚽ [mannschaftssport](https://github.com/leoneyyy/mannschaftssport) | REST service for teams, players and managers; an adapter connects an external player-pass service | Java · Quarkus · REST |
 | 🪐 [Sonnensystem](https://github.com/leoneyyy/Sonnensystem) | Visual simulation of a simplified solar system | Java · JavaFX |
