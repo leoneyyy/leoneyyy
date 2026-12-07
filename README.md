@@ -94,14 +94,10 @@ Visual simulation of a simplified solar system.<br/><br/>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top" align="center">
 <h4>🎞️ <a href="https://github.com/leoneyyy/gifs">gifs</a></h4>
 Desktop tool that turns videos into GIFs.<br/><br/>
 <code>Java 21</code>
-</td>
-<td width="50%" valign="top" align="center">
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoneyyy&layout=compact&hide_border=true&langs_count=6&bg_color=0d1117&title_color=e5484d&text_color=c9d1d9" />
 </td>
 </tr>
 </table>
