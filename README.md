@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=E5484D&center=true&vCenter=true&width=560&lines=Building+REST+APIs+with+Java+%26+Quarkus;Making+a+PS1-style+horror+game+in+Unity;Modeling+everything+myself+in+Blender;Open+to+internships+%26+bachelor+thesis+positions" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=E5484D&center=true&vCenter=true&width=560&lines=Making+a+PS1-style+horror+game+in+Unity;Modeling+everything+myself+in+Blender;Open+to+internships+%26+bachelor+thesis+positions" alt="typing" />
 </p>
 
 <p align="center">
@@ -34,7 +34,6 @@
 - 🕯️ Building **Late Checkout**, a PS1-style horror game
 - 📚 Software architecture & Angular at uni
 - 🔎 Looking for an **internship / thesis** spot
-- 💬 Ask me about Quarkus, Unity or low-poly modeling
 
 </td>
 </tr>
