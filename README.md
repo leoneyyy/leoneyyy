@@ -55,9 +55,7 @@
   First-person escape-room horror in PS1 style, set in a hotel room.<br/>
   Radio tuning, keypad and CCTV puzzles · every 3D asset modeled by me in Blender.
 </p>
-<!-- Replace with a real GIF from the game – this is the single biggest upgrade:
-<p align="center"><img src="assets/late-checkout.gif" width="85%" /></p>
--->
+<p align="center"><img src="assets/late-checkout.png" width="85%" alt="Late Checkout – hotel room" /></p>
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
