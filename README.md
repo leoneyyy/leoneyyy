@@ -43,9 +43,9 @@
 
 <h3 align="center">🛠️ Tech stack</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,maven,postgres,androidstudio,ts,angular,cpp,c,opengl,unity,blender,git,linux,idea&perline=7&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,maven,postgres,androidstudio,ts,angular,cpp,c,unity,blender,git,linux,idea&perline=7&theme=dark" />
 </p>
-<p align="center"><sub>+ Quarkus, JavaFX, Room, WebSockets</sub></p>
+<p align="center"><sub>+ Quarkus, JavaFX, OpenGL, Room, WebSockets</sub></p>
 
 <br/>
 
